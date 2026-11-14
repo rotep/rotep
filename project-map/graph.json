@@ -1,6 +1,6 @@
 {
   "owner": "rotep",
-  "generatedAt": "2026-11-05T11:26:19.043Z",
+  "generatedAt": "2026-11-14T10:51:42.857Z",
   "repositoryCount": 6,
   "groupCount": 4,
   "nodes": [
@@ -8,7 +8,17 @@
       "id": "user:rotep",
       "label": "rotep",
       "type": "owner",
-      "url": "https://github.com/rotep"
+      "url": "https://github.com/rotep",
+      "profileStats": {
+        "ownedStars": 0,
+        "originalRepositories": 5,
+        "followers": 1,
+        "contributedRepositories": 0,
+        "mergedPullRequests": 0,
+        "commits": 0,
+        "limitedRepositories": false,
+        "limitedContributions": false
+      }
     },
     {
       "id": "group:hardware-embedded",
