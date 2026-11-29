@@ -95,5 +95,4 @@ Most of my projects live in private repositories. Linked names are public; the r
 
 - 🌐 **Portfolio Web:** [rotep.site](https://rotep.site)
 - 💼 **LinkedIn:** [tsukamotoriku](https://www.linkedin.com/in/tsukamotoriku/)
-- 📝 **Qiita:** [rotep](https://qiita.com/rotep)
 - ✉️ **Contact:** tsukamoto.rk@gmail.com
