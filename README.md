@@ -2,7 +2,7 @@
 
 **Bridging Humanities & Tech. Full-stack Hardware & Software Engineer exploring VR, AI, and Network Society.**
 
-I am a researcher and engineer based in Gunma, Japan, currently studying at Gunma University's Faculty of Informatics. My work focuses on the intersection of Information Technology (VR/AI/Hardware) and Humanities (Sociology/Psychology), treating my career formation as a process of transforming my "self-narrative" through avatars.
+I am a researcher and engineer based in Gunma, Japan, currently studying at Gunma University's Faculty of Informatics. My work focuses on the intersection of Information Technology (VR/AI/Hardware) and Humanities (Sociology/Psychology).
 
 ---
 
@@ -38,7 +38,6 @@ Most of my projects live in private repositories. Linked names are public; the r
 *   Operating a home lab and VPS with **Proxmox VE**, **Docker**, **Tailscale Subnet Router HA**, and **Xray (VLESS+REALITY)**.
 
 **📚 Research & Community**
-*   **Academic Research:** Investigating Avatar Identification and "Layered Self" formation in network societies.
 *   **AI Evaluation & Governance:** Working on RLHF data correction and QA for large-scale AI projects (OneForma / Centific), and acting as a Google Gemini Student Ambassador.
 
 ---
