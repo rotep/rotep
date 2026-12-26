@@ -1,7 +1,7 @@
 {
   "owner": "rotep",
-  "generatedAt": "2026-12-16T14:47:20.288Z",
-  "repositoryCount": 8,
+  "generatedAt": "2026-12-26T10:32:21.172Z",
+  "repositoryCount": 9,
   "groupCount": 4,
   "nodes": [
     {
@@ -18,6 +18,179 @@
         "commits": 0,
         "limitedRepositories": false,
         "limitedContributions": false
+      }
+    },
+    {
+      "id": "group:applications-services",
+      "label": "Applications & Services",
+      "type": "group",
+      "repositoryCount": 3
+    },
+    {
+      "id": "repository:fcitx5-android",
+      "label": "fcitx5-android",
+      "type": "repository",
+      "url": "https://github.com/rotep/fcitx5-android",
+      "description": "Fcitx5 input method framework and engines ported to Android",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-12-25T14:36:47Z",
+      "updatedAt": "2026-12-25T14:36:47Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.564,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:mobile",
+          "platform:cli",
+          "platform:server"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:compactscope",
+      "label": "compactscope",
+      "type": "repository",
+      "url": "https://github.com/rotep/compactscope",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-12-10T01:42:14Z",
+      "updatedAt": "2026-12-10T09:48:33Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.564,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:cli"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:docs",
+      "label": "docs",
+      "type": "repository",
+      "url": "https://github.com/rotep/docs",
+      "description": "",
+      "language": "MDX",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-11-04T15:36:47Z",
+      "updatedAt": "2026-11-04T15:36:59Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.653,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "ai",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "api",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:template",
+          "platform:web",
+          "platform:cli"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
       }
     },
     {
@@ -371,126 +544,6 @@
       }
     },
     {
-      "id": "group:applications-services",
-      "label": "Applications & Services",
-      "type": "group",
-      "repositoryCount": 2
-    },
-    {
-      "id": "repository:compactscope",
-      "label": "compactscope",
-      "type": "repository",
-      "url": "https://github.com/rotep/compactscope",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-12-10T01:42:14Z",
-      "updatedAt": "2026-12-10T09:48:33Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.564,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "next",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:library",
-          "platform:web",
-          "platform:cli"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:docs",
-      "label": "docs",
-      "type": "repository",
-      "url": "https://github.com/rotep/docs",
-      "description": "",
-      "language": "MDX",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-11-04T15:36:47Z",
-      "updatedAt": "2026-11-04T15:36:59Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.653,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "ai-ml",
-            "source": "readme",
-            "value": "ai",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "api",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:template",
-          "platform:web",
-          "platform:cli"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
       "id": "group:uncategorized",
       "label": "Uncategorized",
       "type": "group",
@@ -544,6 +597,26 @@
   "edges": [
     {
       "source": "user:rotep",
+      "target": "group:applications-services",
+      "type": "ownership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:fcitx5-android",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:compactscope",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:docs",
+      "type": "membership"
+    },
+    {
+      "source": "user:rotep",
       "target": "group:hardware-embedded",
       "type": "ownership"
     },
@@ -579,21 +652,6 @@
     },
     {
       "source": "user:rotep",
-      "target": "group:applications-services",
-      "type": "ownership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:compactscope",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:docs",
-      "type": "membership"
-    },
-    {
-      "source": "user:rotep",
       "target": "group:uncategorized",
       "type": "ownership"
     },
@@ -606,7 +664,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "74171eaa15dc55d63014576abec35af3dd6c90d981a73829cf560835e392f3c1",
+    "corpusFingerprint": "73c52e8f1e6d03aee46385c03ec66ffff5714b12cedfaf1373a20d2ccab77d4a",
     "repositories": [
       {
         "repoId": 1233872401,
@@ -647,6 +705,11 @@
         "repoId": 1490662951,
         "name": "compactscope",
         "contentHash": "d8c668ae3b868d7abe09d74ceeafc3d7d7f0d0e39ef245de7c56f295d83646f9"
+      },
+      {
+        "repoId": 1511472931,
+        "name": "fcitx5-android",
+        "contentHash": "c518b7526cfca78d9c10a6d8696b9d9e3b7151c72ee5c0ab877d5d2b4c22e050"
       }
     ],
     "categories": [
